@@ -37,7 +37,7 @@ Plantilla de backend que sirve como base para obtener un código modular y mante
 3. Configurar variables de entorno
     ```
     cp .env.example .env
-    Editar con el .env credenciales de la base de datos.
+    Editar el .env credenciales de la base de datos.
     ```
 4. Migrar la base de datos
     ```
